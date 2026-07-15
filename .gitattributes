@@ -1,0 +1,12 @@
+# Language statistics tuning for GitHub Linguist
+# This is a Python-first project; keep the language bar representative.
+
+# Do not count Jupyter notebooks toward the language stats (they are large JSON
+# and include saved cell outputs/images).
+*.ipynb linguist-documentation
+
+# Make sure Python files are detected and counted.
+*.py linguist-detectable=true
+
+# Treat markdown docs as documentation.
+*.md linguist-documentation
